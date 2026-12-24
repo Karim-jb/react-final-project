@@ -17,9 +17,9 @@ export default function Registration() {
     setError('');
     setLoading(true);
 
-    const url = isLogin
-      ? 'http://localhost:5000/store/login'
-      : 'http://localhost:5000/store/signup';
+const url = isLogin
+  ? 'https://node-base-22410036.wasmer.app/store/login'
+  : 'https://node-base-22410036.wasmer.app/store/signup';
 
     const body = isLogin
       ? { email: email, password: password }

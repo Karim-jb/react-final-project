@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 
-const API = 'http://localhost:5000/store';
+const API = 'https://node-base-22410036.wasmer.app/store';
 
 export default function ProductDetail() {
   const { id } = useParams();

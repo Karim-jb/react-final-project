@@ -12,7 +12,7 @@ import {
   Shield,
 } from 'lucide-react';
 
-const API = 'http://localhost:5000/store';
+const API = 'https://node-base-22410036.wasmer.app/store';
 
 export default function Admin() {
 
