@@ -1,0 +1,10 @@
+kind: wasmer.io/App.v0
+name: react-final-store-backend
+owner: 22410036
+package: .
+capabilities:
+  database:
+    engine: mysql
+    locality:
+      regions:
+        - fr-roub1
