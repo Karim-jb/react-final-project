@@ -19,3 +19,9 @@ Full-stack product store with customer catalog and single-page admin dashboard.
 cd Backend
 npm install
 node server.js
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
